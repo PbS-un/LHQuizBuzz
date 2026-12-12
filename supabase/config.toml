@@ -1,0 +1,29 @@
+project_id = "lhquizbuzz"
+
+[api]
+port = 54381
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+
+[db]
+port = 54382
+shadow_port = 54380
+major_version = 17
+
+[studio]
+port = 54383
+
+[local_smtp]
+port = 54384
+
+[db.seed]
+enabled = false
+
+[auth]
+site_url = "http://localhost:5173/LHQuizBuzz/"
+enable_signup = true
+enable_anonymous_sign_ins = true
+
+[auth.rate_limit]
+anonymous_users = 120
+
