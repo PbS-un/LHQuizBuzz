@@ -126,7 +126,7 @@ function PlayGame({ session, leave }: { session: TeamSession; leave: () => void 
         </div>
         <div className="buzzer-wrap" data-ready={canBuzz}>
           <div className="buzzer-socket">
-            <button className="buzzer" onClick={buzz} disabled={!canBuzz}>
+            <button className="buzzer" onPointerDown={buzz} disabled={!canBuzz}>
               {pending === round ? '送出中' : '搶答'}
             </button>
           </div>
